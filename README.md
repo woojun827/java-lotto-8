@@ -5,9 +5,7 @@
 - 목적: 프로젝트 기본 패키지 구조 세팅 및 Lotto 클래스 뼈대 생성
 - 내용
   - domain, service, view, util 패키지 생성
-  - Lotto 클래스 생성 및 numbers 필드 정의
-  - 생성자 존재 여부 및 초기 검증 구조 확보
-  - JDK 21 / missionutils 환경 기준 잡기
+  - Lotto 클래스 생성 및 numbers 필드 정의(제공됨)
 
 ## 2. Lotto 번호 유효성 검증 및 정렬/불변 처리
 - 목적: Lotto 객체가 항상 올바른 상태를 갖도록 보장
